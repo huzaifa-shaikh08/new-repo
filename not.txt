@@ -1,0 +1,79 @@
+git branch >>>>>>>>command line relation to git 
+>command line where we give command or instruction to the computer to follow 
+>ls= list the file and folders in the current folder 
+(changes-1)
+
+>>>basic command of git 
+>>>clone
+>helps to clone a repo in the local machine 
+>>we have 2 places 1.emote and 2.local 
+>local mean our laptop (means file in our laptop )
+>remote means the file tat are present at the github 
+>clone help to copy the project from the git hub repo 
+>to use it we will write in terminal  
+>git clone https://github.com/huzaifa-shaikh08/first-repo.git
+>now if we want to go inside that perticular directory we will write cd on terminal 
+>cd path name 
+
+>>>status command 
+>provides the staus of git file like up to date or something 
+>to doo that we will write git status
+>it provide diffrent status 
+>like changes untracked etc
+>there are diff type of status like 
+>modified >>means changes had been with the file 
+>unmodified >>> means chnages have not been made 
+>untracked>>> means git doesnot know about that file 
+>staged >> means files are added but not commited(like an evolution) 
+>unchnged >> means the staged is commited 
+
+
+>>flow 
+>in start we have untracked file then we tracked them
+>or we can have modfied file 
+>then we add them means making them staed 
+> then we commit them 
+>now they have unchanged 
+
+
+>>>>>>add and commit 
+>we know that if we need to change something on the file we will make directly changes 
+>to make teh git tot track them first we need to add them 
+>to do that we write git add <file name >
+>add new or modifed file to staged area (it is like engegment stage)
+>to add all the file at the same time we will write add . 
+>now we will do commit to make changes with follow message 
+>means that is the final thing means we have completed changes and saved them
+
+
+
+>>>>>>>push 
+>>uploading loacal repo to remote repo
+>to do that we will write git push origin main 
+
+
+>>>now how to manage the code which will we written from scratch from loacal means our computers
+>init command 
+>help to create a new repo from 
+>first we go outside by cd .. 
+>then create a repo by mkdir localrepo 
+>then go inside it of taht repo by cd local repo 
+>make sure to create .git by git init 
+cd ..
+
+>> we can use -u instead of git push origin main 
+>means we will push all the code to origin main 
+>means only one time we will write git push -u origin main
+>and after that when we need to push on main we can just use git push
+
+
+
+>>>>>>>>git branches 
+>branches help to do multiple work on main file without any delay 
+>like a brenches have diff work going on diff from one another 
+> and after all the work done all the diff branches are merged 
+>we can chek on wich branch we are on by git branch 
+> we can also change the name of current branch by git -m branchname (main)
+>to go from one branch to another we can use git checkout 
+>to create a new branch we can write git checkout -b <-branch name ->
+>to delete a brand we can write git checkout -d <branch name >
